@@ -3,5 +3,5 @@ apiVersion: v2
 name: sure-notifier
 description: API-only transaction notifications for the personal Sure iOS app
 type: application
-version: 0.1.0
+version: 0.2.0
 appVersion: 0.1.0

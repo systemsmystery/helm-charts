@@ -2,6 +2,8 @@
 image:
   repository: artifacts.ext.ldn.casa/docker-local/sure-notifier
   digest: ""
+route:
+  annotations: {}
 hostname: sure-notify.ext.ldn.casa
 sureURL: https://budget.ext.ldn.casa
 deliveryEnabled: true
