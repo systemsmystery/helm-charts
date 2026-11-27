@@ -1,0 +1,53 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": [
+    "image",
+    "sureURL",
+    "hostname",
+    "deliveryEnabled",
+    "apnsEnvironment",
+    "apnsSecretName"
+  ],
+  "properties": {
+    "image": {
+      "type": "object",
+      "required": [
+        "repository",
+        "digest"
+      ],
+      "properties": {
+        "repository": {
+          "type": "string",
+          "minLength": 1
+        },
+        "digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        }
+      }
+    },
+    "sureURL": {
+      "type": "string",
+      "pattern": "^https://"
+    },
+    "hostname": {
+      "type": "string",
+      "minLength": 1
+    },
+    "deliveryEnabled": {
+      "type": "boolean"
+    },
+    "apnsEnvironment": {
+      "type": "string",
+      "enum": [
+        "sandbox",
+        "production"
+      ]
+    },
+    "apnsSecretName": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

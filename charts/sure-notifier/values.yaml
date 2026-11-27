@@ -1,0 +1,11 @@
+---
+image:
+  repository: artifacts.ext.ldn.casa/docker-local/sure-notifier
+  digest: ""
+hostname: sure-notify.ext.ldn.casa
+sureURL: https://budget.ext.ldn.casa
+deliveryEnabled: true
+storageClass: longhorn
+storageSize: 1Gi
+apnsEnvironment: sandbox
+apnsSecretName: sure-apns
